@@ -1,11 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/unbounded/500.css";
-import "@fontsource/unbounded/700.css";
-import "@fontsource/unbounded/800.css";
 import "@fontsource/montserrat/400.css";
 import "@fontsource/montserrat/500.css";
 import "@fontsource/montserrat/600.css";
 import "@fontsource/montserrat/700.css";
+import "@fontsource/montserrat/800.css";
+import "@fontsource/montserrat/900.css";
 import "@fontsource/cormorant-garamond/600.css";
 import "@fontsource/cormorant-garamond/600-italic.css";
 import "./globals.css";
